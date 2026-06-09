@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: com.dbtest.InsertDataToDBTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 1.025 s <<< FAILURE! - in com.dbtest.InsertDataToDBTest
+insertingData(com.dbtest.InsertDataToDBTest)  Time elapsed: 0.875 s  <<< ERROR!
+java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '107' for key 'credentials.PRIMARY'
+	at com.dbtest.InsertDataToDBTest.insertingData(InsertDataToDBTest.java:22)
+
